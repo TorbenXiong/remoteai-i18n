@@ -2,5 +2,21 @@
   "client.lounge.muteNotifications": "消息免打扰",
   "client.lounge.unmuteNotifications": "取消免打扰",
   "client.lounge.notificationsMuted": "已开启免打扰",
-  "client.lounge.notificationSaveFailed": "未能保存免打扰设置，请稍后重试。"
+  "client.lounge.notificationSaveFailed": "未能保存免打扰设置，请稍后重试。",
+  "client.lounge.soundTitle": "私聊提示音",
+  "client.lounge.soundEnabled": "开启私聊提示音",
+  "client.lounge.soundTone": "提示音",
+  "client.lounge.soundChime": "清脆",
+  "client.lounge.soundBell": "铃声",
+  "client.lounge.soundBubble": "气泡",
+  "client.lounge.soundPreview": "试听",
+  "client.lounge.soundCustom": "自定义音频",
+  "client.lounge.soundUpload": "选择音频",
+  "client.lounge.soundRemove": "移除音频",
+  "client.lounge.soundFileHint": "支持 MP3、WAV、OGG 等音频，最大 10 MB，播放前 5 秒。",
+  "client.lounge.soundLocalOnly": "设置和自定义音频仅保存在当前设备，不会同步。免打扰私聊不会播放提示音。",
+  "client.lounge.soundFileSize": "请选择不超过 10 MB 的音频文件。",
+  "client.lounge.soundFileInvalid": "无法播放这个文件，请选择当前设备支持的音频。",
+  "client.lounge.soundStorageFailed": "未能保存或读取提示音设置，请重试。",
+  "client.lounge.soundPlaybackFailed": "暂时无法播放，请检查音频文件和设备声音设置。"
 }

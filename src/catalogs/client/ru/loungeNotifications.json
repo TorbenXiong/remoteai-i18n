@@ -2,5 +2,21 @@
   "client.lounge.muteNotifications": "Отключить уведомления",
   "client.lounge.unmuteNotifications": "Включить уведомления",
   "client.lounge.notificationsMuted": "Уведомления отключены",
-  "client.lounge.notificationSaveFailed": "Не удалось сохранить настройки уведомлений. Повторите попытку позже."
+  "client.lounge.notificationSaveFailed": "Не удалось сохранить настройки уведомлений. Повторите попытку позже.",
+  "client.lounge.soundTitle": "Звук личных сообщений",
+  "client.lounge.soundEnabled": "Включить звук личных сообщений",
+  "client.lounge.soundTone": "Звук",
+  "client.lounge.soundChime": "Перезвон",
+  "client.lounge.soundBell": "Колокольчик",
+  "client.lounge.soundBubble": "Пузырьки",
+  "client.lounge.soundPreview": "Прослушать",
+  "client.lounge.soundCustom": "Свой аудиофайл",
+  "client.lounge.soundUpload": "Выбрать аудио",
+  "client.lounge.soundRemove": "Удалить аудио",
+  "client.lounge.soundFileHint": "MP3, WAV, OGG и другие поддерживаемые форматы, до 10 МБ. Воспроизводятся первые 5 секунд.",
+  "client.lounge.soundLocalOnly": "Настройки и аудиофайл сохраняются только на этом устройстве и не синхронизируются. Чаты с отключёнными уведомлениями остаются без звука.",
+  "client.lounge.soundFileSize": "Выберите непустой аудиофайл размером до 10 МБ.",
+  "client.lounge.soundFileInvalid": "Не удалось воспроизвести файл. Выберите аудио, которое поддерживает это устройство.",
+  "client.lounge.soundStorageFailed": "Не удалось сохранить или загрузить настройки звука. Попробуйте ещё раз.",
+  "client.lounge.soundPlaybackFailed": "Не удалось воспроизвести звук. Проверьте аудиофайл и настройки звука устройства."
 }

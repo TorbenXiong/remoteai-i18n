@@ -2,5 +2,21 @@
   "client.lounge.muteNotifications": "Mute notifications",
   "client.lounge.unmuteNotifications": "Unmute notifications",
   "client.lounge.notificationsMuted": "Notifications muted",
-  "client.lounge.notificationSaveFailed": "Could not save notification settings. Try again later."
+  "client.lounge.notificationSaveFailed": "Could not save notification settings. Try again later.",
+  "client.lounge.soundTitle": "Private message sounds",
+  "client.lounge.soundEnabled": "Play private message sounds",
+  "client.lounge.soundTone": "Sound",
+  "client.lounge.soundChime": "Chime",
+  "client.lounge.soundBell": "Bell",
+  "client.lounge.soundBubble": "Bubble",
+  "client.lounge.soundPreview": "Preview",
+  "client.lounge.soundCustom": "Custom audio",
+  "client.lounge.soundUpload": "Choose audio",
+  "client.lounge.soundRemove": "Remove audio",
+  "client.lounge.soundFileHint": "MP3, WAV, OGG and other supported audio, up to 10 MB. Plays the first 5 seconds.",
+  "client.lounge.soundLocalOnly": "Settings and custom audio stay on this device and are not synced. Muted chats stay silent.",
+  "client.lounge.soundFileSize": "Choose a non-empty audio file up to 10 MB.",
+  "client.lounge.soundFileInvalid": "This file cannot be played. Choose audio supported by this device.",
+  "client.lounge.soundStorageFailed": "Could not save or load sound settings. Please try again.",
+  "client.lounge.soundPlaybackFailed": "Could not play the sound. Check the audio file and your device's sound settings."
 }
