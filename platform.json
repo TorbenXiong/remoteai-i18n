@@ -1,6 +1,10 @@
 {
   "mirrors": [
     {
+      "source": "platform/desktop/src-tauri/src/codex_gui/computer_reference_copy.rs",
+      "target": "apps/desktop/src-tauri/src/codex_gui/computer_reference_copy.rs"
+    },
+    {
       "source": "platform/desktop/src-tauri/src/provider_browser/certificates/copy.rs",
       "target": "apps/desktop/src-tauri/src/provider_browser/certificates/copy.rs"
     },
