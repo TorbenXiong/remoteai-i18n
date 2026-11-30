@@ -1,4 +1,6 @@
 {
+  "client.desktopMisc.privateLoginOnClientManual": "Откройте приватное окно браузера на компьютере с Remote AI и вставьте в него эту ссылку для авторизации.",
+  "client.desktopMisc.claudeLoginOnClientNotice": "Откройте страницу входа на компьютере с Remote AI, затем вставьте код авторизации на этой странице.",
   "client.desktopMisc.loginOnClientNotice": "Страница входа откроется на компьютере с Remote AI. После входа на том компьютере аккаунт появится здесь.",
   "client.desktopMisc.loginInClientBrowser": "Открыть браузер клиента",
   "client.desktopMisc.loginInClientWindow": "Открыть окно входа на клиенте",

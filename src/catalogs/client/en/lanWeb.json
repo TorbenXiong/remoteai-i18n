@@ -1,4 +1,6 @@
 {
+  "client.desktopMisc.privateLoginOnClientManual": "Open a private browser window on the computer running Remote AI and paste this authorization link there.",
+  "client.desktopMisc.claudeLoginOnClientNotice": "Open the sign-in page on the computer running Remote AI, then paste the authorization code into this page.",
   "client.desktopMisc.loginOnClientNotice": "The sign-in page opens on the computer running Remote AI. Complete sign-in there; the account will then appear here.",
   "client.desktopMisc.loginInClientBrowser": "Open the client’s browser",
   "client.desktopMisc.loginInClientWindow": "Open a login window on the client",

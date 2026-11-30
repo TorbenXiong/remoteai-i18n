@@ -1,4 +1,6 @@
 {
+  "client.desktopMisc.privateLoginOnClientManual": "Remote AI を実行しているコンピューターでプライベートブラウズウィンドウを開き、この認証リンクを貼り付けてください。",
+  "client.desktopMisc.claudeLoginOnClientNotice": "Remote AI を実行しているコンピューターでログインし、認証コードをこのページに貼り付けてください。",
   "client.desktopMisc.loginOnClientNotice": "ログインページは Remote AI を実行しているコンピューターで開きます。そこでログインを完了すると、このページにアカウントが表示されます。",
   "client.desktopMisc.loginInClientBrowser": "クライアントのブラウザーでログイン",
   "client.desktopMisc.loginInClientWindow": "クライアントのログインウィンドウで開く",

@@ -1,4 +1,6 @@
 {
+  "client.desktopMisc.privateLoginOnClientManual": "请在运行 Remote AI 的电脑上打开隐私浏览窗口，并在那里粘贴此授权链接。",
+  "client.desktopMisc.claudeLoginOnClientNotice": "请在运行 Remote AI 的电脑上完成登录，再将授权码粘贴到此页面。",
   "client.desktopMisc.loginOnClientNotice": "登录页面将在运行 Remote AI 的电脑上打开。在那里完成登录后，账号会显示在此页面。",
   "client.desktopMisc.loginInClientBrowser": "在客户端浏览器中登录",
   "client.desktopMisc.loginInClientWindow": "在客户端登录窗口中登录",

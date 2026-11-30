@@ -118,6 +118,7 @@ export interface MessageParams10 {
   "client.desktopMisc.builtInCodexGui": Record<string, never>;
   "client.desktopMisc.chooseAnAccountFileSmallerThan20Mb": Record<string, never>;
   "client.desktopMisc.chooseTheCodexHomeToManage": Record<string, never>;
+  "client.desktopMisc.claudeLoginOnClientNotice": Record<string, never>;
   "client.desktopMisc.clientLoginOpened": Record<string, never>;
   "client.desktopMisc.column": { "value1": string | number };
   "client.desktopMisc.couldNotLoadTheFolderListPleaseTryAgain": Record<string, never>;
@@ -132,6 +133,7 @@ export interface MessageParams10 {
   "client.desktopMisc.loginOnClientNotice": Record<string, never>;
   "client.desktopMisc.manageCodexConfigTomlSettings": Record<string, never>;
   "client.desktopMisc.openingClientLogin": Record<string, never>;
+  "client.desktopMisc.privateLoginOnClientManual": Record<string, never>;
   "client.desktopMisc.sessionMigrationRequiresTheRemoteAiDesktopApp": Record<string, never>;
   "client.desktopMisc.webSessionOnClient": Record<string, never>;
   "client.desktopQuickMenu.couldNotLoadTheMenuReopenIt": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams10 {
   "client.dictation.couldNotReadTheRecordingPleaseRecordAgain": Record<string, never>;
   "client.dictation.noAudioWasRecordedPleaseTryAgain": Record<string, never>;
   "client.dictation.noMicrophoneFoundConnectOneAndRetry": Record<string, never>;
-  "client.dictation.noSpeechWasRecognizedPleaseRecordAgain": Record<string, never>;
-  "client.dictation.pleaseRecordAShorterAudioClipAndTryAgain": Record<string, never>;
 }
