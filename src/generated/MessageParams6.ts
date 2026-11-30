@@ -95,6 +95,8 @@ export interface MessageParams6 {
   "client.cliImport.unableToWriteInstallationFilesCheckThatTheDiskIs": Record<string, never>;
   "client.cliImport.useAVerificationFileFromTheSameReleaseIfProvided": Record<string, never>;
   "client.cliImport.verifyingAndImportingFilesPleaseWait": Record<string, never>;
+  "client.clipboard.imageCopySaveInstead": Record<string, never>;
+  "client.clipboard.pasteManually": Record<string, never>;
   "client.codexStatus.disrupted": Record<string, never>;
   "client.codexStatus.disruptedHint": Record<string, never>;
   "client.codexStatus.open": { "status": string | number };
@@ -198,6 +200,4 @@ export interface MessageParams6 {
   "client.composer.showInRemoteFileManager": Record<string, never>;
   "client.composer.sourceFolder": Record<string, never>;
   "client.composer.sourceFolderPath": Record<string, never>;
-  "client.composer.startGoal": Record<string, never>;
-  "client.composer.stopAutomaticRetries": Record<string, never>;
 }
