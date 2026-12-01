@@ -149,6 +149,17 @@ export interface MessageParams17 {
   "client.imageAi.submitting": Record<string, never>;
   "client.imageAi.theEditedImageWillAppearInThisConversation": Record<string, never>;
   "client.imageAi.widthPixels": Record<string, never>;
+  "client.imageEditor.applyCrop": Record<string, never>;
+  "client.imageEditor.crop": Record<string, never>;
+  "client.imageEditor.cropBottom": Record<string, never>;
+  "client.imageEditor.cropBottomLeft": Record<string, never>;
+  "client.imageEditor.cropBottomRight": Record<string, never>;
+  "client.imageEditor.cropLeft": Record<string, never>;
+  "client.imageEditor.cropRegion": Record<string, never>;
+  "client.imageEditor.cropRight": Record<string, never>;
+  "client.imageEditor.cropTop": Record<string, never>;
+  "client.imageEditor.cropTopLeft": Record<string, never>;
+  "client.imageEditor.cropTopRight": Record<string, never>;
   "client.interface.goal": Record<string, never>;
   "client.interface.message": Record<string, never>;
   "client.interface.message.09c48a": Record<string, never>;
@@ -189,15 +200,4 @@ export interface MessageParams17 {
   "client.lounge.accountLookupAmbiguous": Record<string, never>;
   "client.lounge.accountLookupFailed": Record<string, never>;
   "client.lounge.accountLookupHint": Record<string, never>;
-  "client.lounge.accountLookupInvalid": Record<string, never>;
-  "client.lounge.accountLookupLabel": Record<string, never>;
-  "client.lounge.accountLookupNotFound": Record<string, never>;
-  "client.lounge.accountLookupSelf": Record<string, never>;
-  "client.lounge.accountSettings": Record<string, never>;
-  "client.lounge.actionFailed": Record<string, never>;
-  "client.lounge.addImage": Record<string, never>;
-  "client.lounge.adminBadge": Record<string, never>;
-  "client.lounge.adminDurationHint": Record<string, never>;
-  "client.lounge.adminOnlineCount": { "count": string | number };
-  "client.lounge.adminSettings": Record<string, never>;
 }

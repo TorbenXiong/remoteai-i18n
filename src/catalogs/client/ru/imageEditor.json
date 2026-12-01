@@ -1,0 +1,13 @@
+{
+  "client.imageEditor.crop": "Обрезать",
+  "client.imageEditor.applyCrop": "Применить обрезку",
+  "client.imageEditor.cropRegion": "Переместить область обрезки",
+  "client.imageEditor.cropTop": "Изменить верхнюю границу обрезки",
+  "client.imageEditor.cropBottom": "Изменить нижнюю границу обрезки",
+  "client.imageEditor.cropLeft": "Изменить левую границу обрезки",
+  "client.imageEditor.cropRight": "Изменить правую границу обрезки",
+  "client.imageEditor.cropTopLeft": "Изменить левый верхний угол обрезки",
+  "client.imageEditor.cropTopRight": "Изменить правый верхний угол обрезки",
+  "client.imageEditor.cropBottomLeft": "Изменить левый нижний угол обрезки",
+  "client.imageEditor.cropBottomRight": "Изменить правый нижний угол обрезки"
+}

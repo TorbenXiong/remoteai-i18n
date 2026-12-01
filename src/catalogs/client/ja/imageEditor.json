@@ -1,0 +1,13 @@
+{
+  "client.imageEditor.crop": "切り抜き",
+  "client.imageEditor.applyCrop": "切り抜きを確定",
+  "client.imageEditor.cropRegion": "切り抜き範囲を移動",
+  "client.imageEditor.cropTop": "切り抜き範囲の上辺を調整",
+  "client.imageEditor.cropBottom": "切り抜き範囲の下辺を調整",
+  "client.imageEditor.cropLeft": "切り抜き範囲の左辺を調整",
+  "client.imageEditor.cropRight": "切り抜き範囲の右辺を調整",
+  "client.imageEditor.cropTopLeft": "切り抜き範囲の左上を調整",
+  "client.imageEditor.cropTopRight": "切り抜き範囲の右上を調整",
+  "client.imageEditor.cropBottomLeft": "切り抜き範囲の左下を調整",
+  "client.imageEditor.cropBottomRight": "切り抜き範囲の右下を調整"
+}
