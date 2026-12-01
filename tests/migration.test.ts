@@ -60,6 +60,7 @@ import loungeNotifications from '../src/catalogs/client/zh/loungeNotifications.j
 import loungeTray from '../src/catalogs/client/zh/loungeTray.json';
 import conversationSync from '../src/catalogs/client/zh/conversation-sync.json';
 import questions from '../src/catalogs/client/zh/questions.json';
+import cleanup from '../src/catalogs/client/zh/cleanup.json';
 
 const baselines = {
   "client": "53df2c7fb8ee5d237a417b7bb69de30a1b04dcd1f34b52753015af7aa40f9e1d",
@@ -67,6 +68,7 @@ const baselines = {
 
 // New complete templates added after migration are covered by the catalog completeness checks.
 const additions = new Set(['client.chat.usePlugin',
+  ...Object.keys(cleanup),
   ...Object.keys(lanWeb),
   'client.terminal.openInSidebarBrowser', 'client.terminal.openInStandaloneBrowser',
   'client.terminal.openInExternalBrowser',
