@@ -1,0 +1,20 @@
+{
+  "client.antigravity.planFree": "Бесплатный",
+  "client.antigravity.planPro": "Pro",
+  "client.antigravity.planUltra": "Ultra",
+  "client.antigravity.planStandard": "Стандартный",
+  "client.antigravity.title": "Добавить / обновить аккаунт Antigravity",
+  "client.antigravity.hint": "После входа выберите этот аккаунт в Agent Hub для Codex, Claude или Gemini CLI, чтобы использовать модели Antigravity.",
+  "client.antigravity.signIn": "Войти через Google",
+  "client.antigravity.signInHint": "Пройдите авторизацию в браузере и вставьте ссылку возврата.",
+  "client.antigravity.callbackHint": "После авторизации браузер может сообщить, что localhost недоступен. Скопируйте полный адрес из адресной строки и вставьте его ниже.",
+  "client.antigravity.callback": "Ссылка возврата после авторизации",
+  "client.antigravity.saved": "Аккаунт Antigravity сохранён. Его можно выбрать в Agent Hub.",
+  "client.antigravity.menuHint": "Google · Поддерживает три CLI",
+  "client.antigravity.networkFailed": "Не удалось подключиться к Antigravity. Повторите попытку позже.",
+  "client.antigravity.projectUnavailable": "Аккаунт ещё не готов к работе с Antigravity. Завершите настройку в Antigravity и войдите снова.",
+  "client.antigravity.noModels": "Для этого аккаунта нет доступных моделей. Убедитесь, что Antigravity включён, и повторите попытку.",
+  "client.antigravity.managedAccount": "Управляйте этим аккаунтом в разделе Antigravity на странице аккаунтов.",
+  "client.antigravity.removeHint": "Удалить авторизацию Antigravity, сохранённую на этом компьютере. Для продолжения сеансов потребуется выбрать другой аккаунт.",
+  "client.antigravity.selectDevice": "Выберите компьютер для управления аккаунтами Antigravity"
+}

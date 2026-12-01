@@ -1,0 +1,20 @@
+{
+  "client.antigravity.planFree": "無料",
+  "client.antigravity.planPro": "Pro",
+  "client.antigravity.planUltra": "Ultra",
+  "client.antigravity.planStandard": "標準",
+  "client.antigravity.title": "Antigravity アカウントの追加・更新",
+  "client.antigravity.hint": "ログイン後、Agent Hub の Codex、Claude、Gemini CLI でこのアカウントを選択すると、Antigravity のモデルを利用できます。",
+  "client.antigravity.signIn": "Google でログイン",
+  "client.antigravity.signInHint": "ブラウザーで認証し、戻り先のリンクを貼り付けてください。",
+  "client.antigravity.callbackHint": "認証後、localhost に接続できないと表示される場合があります。アドレスバーのリンク全体をコピーして下に貼り付けてください。",
+  "client.antigravity.callback": "認証後の戻り先リンク",
+  "client.antigravity.saved": "Antigravity アカウントを保存しました。Agent Hub で選択できます。",
+  "client.antigravity.menuHint": "Google · 3 種類の CLI に対応",
+  "client.antigravity.networkFailed": "現在 Antigravity に接続できません。しばらくしてから再試行してください。",
+  "client.antigravity.projectUnavailable": "このアカウントは Antigravity を利用する準備ができていません。Antigravity で設定を完了し、再度ログインしてください。",
+  "client.antigravity.noModels": "このアカウントで利用できるモデルがありません。Antigravity が有効になっていることを確認してください。",
+  "client.antigravity.managedAccount": "アカウントページの Antigravity セクションで管理してください。",
+  "client.antigravity.removeHint": "このコンピューターに保存された Antigravity の認証情報を削除します。利用中のセッションを続けるには別のアカウントが必要です。",
+  "client.antigravity.selectDevice": "Antigravity アカウントを管理するコンピューターを選択"
+}

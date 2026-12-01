@@ -1,6 +1,7 @@
 import loungeAttachments from '../src/catalogs/client/zh/loungeAttachments.json';
 import lanWeb from '../src/catalogs/client/zh/lanWeb.json';
 import officialAccounts from '../src/catalogs/client/zh/officialAccounts.json';
+import antigravity from '../src/catalogs/client/zh/antigravity.json';
 import cliGui from '../src/catalogs/client/zh/cliGui.json';
 import remoteCommand from '../src/catalogs/client/zh/remoteCommand.json';
 import computerUseAdmin from '../src/catalogs/client/zh/computerUseAdmin.json';
@@ -74,6 +75,7 @@ const additions = new Set(['client.chat.usePlugin',
   'client.terminal.openInSidebarBrowser', 'client.terminal.openInStandaloneBrowser',
   'client.terminal.openInExternalBrowser',
   ...Object.keys(officialAccounts),
+  ...Object.keys(antigravity),
   ...Object.keys(taskRecovery),
   ...Object.keys(cliGui),
   ...Object.keys(conversationSync),
