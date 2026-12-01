@@ -1,0 +1,13 @@
+{
+  "client.lounge.historySelect": "複数選択",
+  "client.lounge.historyClear": "履歴を消去",
+  "client.lounge.historySelectedCount": "{count}件選択中",
+  "client.lounge.historyDeleteSelected": "選択した履歴を削除",
+  "client.lounge.historyCancelSelection": "キャンセル",
+  "client.lounge.historySelectMessage": "{account}が{time}に送信したメッセージを選択",
+  "client.lounge.historyClearTitle": "この会話の履歴を消去しますか？",
+  "client.lounge.historyDeleteTitle": "選択した履歴を削除しますか？",
+  "client.lounge.historyClearConfirm": "この会話のすべての履歴が、ご利用のすべての端末から削除されます。元に戻せません。他の人の履歴には影響しません。",
+  "client.lounge.historyDeleteConfirm": "選択した{count}件の履歴が、ご利用のすべての端末から削除されます。元に戻せません。他の人の履歴には影響しません。",
+  "client.lounge.historyDeleteFailed": "削除できませんでした。履歴は保持されています。もう一度お試しください。"
+}

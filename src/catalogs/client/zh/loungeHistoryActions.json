@@ -1,0 +1,13 @@
+{
+  "client.lounge.historySelect": "多选",
+  "client.lounge.historyClear": "清空历史记录",
+  "client.lounge.historySelectedCount": "已选 {count} 条",
+  "client.lounge.historyDeleteSelected": "删除所选",
+  "client.lounge.historyCancelSelection": "取消",
+  "client.lounge.historySelectMessage": "选择 {account} 于 {time} 发送的消息",
+  "client.lounge.historyClearTitle": "清空当前会话的历史记录？",
+  "client.lounge.historyDeleteTitle": "删除所选记录？",
+  "client.lounge.historyClearConfirm": "当前会话的全部记录将从你所有设备上删除，无法恢复。其他人的记录不受影响。",
+  "client.lounge.historyDeleteConfirm": "选中的 {count} 条记录将从你所有设备上删除，无法恢复。其他人的记录不受影响。",
+  "client.lounge.historyDeleteFailed": "删除失败，记录已保留。请重试。"
+}

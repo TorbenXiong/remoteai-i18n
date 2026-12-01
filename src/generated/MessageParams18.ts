@@ -49,7 +49,15 @@ export interface MessageParams18 {
   "client.lounge.groupReadersEmpty": Record<string, never>;
   "client.lounge.groupReadersTitle": Record<string, never>;
   "client.lounge.history": Record<string, never>;
+  "client.lounge.historyCancelSelection": Record<string, never>;
+  "client.lounge.historyClear": Record<string, never>;
+  "client.lounge.historyClearConfirm": Record<string, never>;
+  "client.lounge.historyClearTitle": Record<string, never>;
   "client.lounge.historyCount": { "count": string | number };
+  "client.lounge.historyDeleteConfirm": { "count": string | number };
+  "client.lounge.historyDeleteFailed": Record<string, never>;
+  "client.lounge.historyDeleteSelected": Record<string, never>;
+  "client.lounge.historyDeleteTitle": Record<string, never>;
   "client.lounge.historyEmpty": Record<string, never>;
   "client.lounge.historyHint": Record<string, never>;
   "client.lounge.historyLoadFailed": Record<string, never>;
@@ -59,6 +67,9 @@ export interface MessageParams18 {
   "client.lounge.historyPrevious": Record<string, never>;
   "client.lounge.historyRetry": Record<string, never>;
   "client.lounge.historySaveFailed": Record<string, never>;
+  "client.lounge.historySelect": Record<string, never>;
+  "client.lounge.historySelectedCount": { "count": string | number };
+  "client.lounge.historySelectMessage": { "account": string | number; "time": string | number };
   "client.lounge.image": Record<string, never>;
   "client.lounge.imageFailed": Record<string, never>;
   "client.lounge.imageFormat": Record<string, never>;
@@ -189,15 +200,4 @@ export interface MessageParams18 {
   "client.lounge.unpinChat": Record<string, never>;
   "client.lounge.userOffline": Record<string, never>;
   "client.lounge.userOnline": Record<string, never>;
-  "client.lounge.userUnavailable": Record<string, never>;
-  "client.lounge.viewOriginal": Record<string, never>;
-  "client.lounge.viewProfile": { "account": string | number };
-  "client.mappingCertificate.advanced": Record<string, never>;
-  "client.mappingCertificate.back": Record<string, never>;
-  "client.mappingCertificate.changed": Record<string, never>;
-  "client.mappingCertificate.description": { "host": string | number };
-  "client.mappingCertificate.remember": Record<string, never>;
-  "client.mappingCertificate.title": Record<string, never>;
-  "client.mappingCertificate.trust": Record<string, never>;
-  "client.mappingEditor.alias": Record<string, never>;
 }
