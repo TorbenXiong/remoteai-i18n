@@ -1,0 +1,13 @@
+{
+  "client.lounge.historySelect": "Select messages",
+  "client.lounge.historyClear": "Clear history",
+  "client.lounge.historySelectedCount": "{count} selected",
+  "client.lounge.historyDeleteSelected": "Delete selected",
+  "client.lounge.historyCancelSelection": "Cancel",
+  "client.lounge.historySelectMessage": "Select the message from {account} at {time}",
+  "client.lounge.historyClearTitle": "Clear this conversation’s history?",
+  "client.lounge.historyDeleteTitle": "Delete selected records?",
+  "client.lounge.historyClearConfirm": "All records in this conversation will be permanently deleted from all your devices. Other people’s records will not change.",
+  "client.lounge.historyDeleteConfirm": "The {count} selected records will be permanently deleted from all your devices. Other people’s records will not change.",
+  "client.lounge.historyDeleteFailed": "Couldn’t delete the records. They have been kept. Please try again."
+}

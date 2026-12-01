@@ -1,0 +1,13 @@
+{
+  "client.lounge.historySelect": "Выбрать",
+  "client.lounge.historyClear": "Очистить историю",
+  "client.lounge.historySelectedCount": "Выбрано: {count}",
+  "client.lounge.historyDeleteSelected": "Удалить выбранное",
+  "client.lounge.historyCancelSelection": "Отмена",
+  "client.lounge.historySelectMessage": "Выбрать сообщение от {account}, отправленное {time}",
+  "client.lounge.historyClearTitle": "Очистить историю этого чата?",
+  "client.lounge.historyDeleteTitle": "Удалить выбранные записи?",
+  "client.lounge.historyClearConfirm": "Все записи этого чата будут безвозвратно удалены со всех ваших устройств. Записи других участников останутся.",
+  "client.lounge.historyDeleteConfirm": "Выбранные записи ({count}) будут безвозвратно удалены со всех ваших устройств. Записи других участников останутся.",
+  "client.lounge.historyDeleteFailed": "Не удалось удалить записи. Они сохранены. Попробуйте ещё раз."
+}

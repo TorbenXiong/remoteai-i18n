@@ -1,0 +1,20 @@
+{
+  "client.antigravity.planFree": "Free",
+  "client.antigravity.planPro": "Pro",
+  "client.antigravity.planUltra": "Ultra",
+  "client.antigravity.planStandard": "Standard",
+  "client.antigravity.title": "Add / update Antigravity account",
+  "client.antigravity.hint": "After signing in, select this account in Agent Hub for Codex, Claude, or Gemini CLI to use models available through Antigravity.",
+  "client.antigravity.signIn": "Sign in with Google",
+  "client.antigravity.signInHint": "Authorize in your browser, then paste the callback link.",
+  "client.antigravity.callbackHint": "After authorization, your browser may say it cannot connect to localhost. Copy the full address from the address bar and paste it below.",
+  "client.antigravity.callback": "Authorization callback link",
+  "client.antigravity.saved": "Antigravity account saved. You can now select it in Agent Hub.",
+  "client.antigravity.menuHint": "Google · Works with all three CLIs",
+  "client.antigravity.networkFailed": "Unable to reach Antigravity right now. Please try again later.",
+  "client.antigravity.projectUnavailable": "This account is not ready for Antigravity. Complete account setup in Antigravity, then sign in again.",
+  "client.antigravity.noModels": "No models are available for this account. Check that Antigravity is enabled, then try again.",
+  "client.antigravity.managedAccount": "Manage this account in the Antigravity section of the Accounts page.",
+  "client.antigravity.removeHint": "Delete the Antigravity authorization saved on this computer. Sessions using this account will need another account to continue.",
+  "client.antigravity.selectDevice": "Choose the computer for Antigravity accounts"
+}

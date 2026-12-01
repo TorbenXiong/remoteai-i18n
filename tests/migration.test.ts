@@ -1,6 +1,7 @@
 import loungeAttachments from '../src/catalogs/client/zh/loungeAttachments.json';
 import lanWeb from '../src/catalogs/client/zh/lanWeb.json';
 import officialAccounts from '../src/catalogs/client/zh/officialAccounts.json';
+import antigravity from '../src/catalogs/client/zh/antigravity.json';
 import cliGui from '../src/catalogs/client/zh/cliGui.json';
 import remoteCommand from '../src/catalogs/client/zh/remoteCommand.json';
 import computerUseAdmin from '../src/catalogs/client/zh/computerUseAdmin.json';
@@ -58,6 +59,7 @@ import loungeMenus from '../src/catalogs/client/zh/loungeMenus.json';
 import loungeAssistance from '../src/catalogs/client/zh/loungeAssistance.json';
 import loungeNotifications from '../src/catalogs/client/zh/loungeNotifications.json';
 import loungeTray from '../src/catalogs/client/zh/loungeTray.json';
+import loungeHistoryActions from '../src/catalogs/client/zh/loungeHistoryActions.json';
 import conversationSync from '../src/catalogs/client/zh/conversation-sync.json';
 import questions from '../src/catalogs/client/zh/questions.json';
 import cleanup from '../src/catalogs/client/zh/cleanup.json';
@@ -73,6 +75,7 @@ const additions = new Set(['client.chat.usePlugin',
   'client.terminal.openInSidebarBrowser', 'client.terminal.openInStandaloneBrowser',
   'client.terminal.openInExternalBrowser',
   ...Object.keys(officialAccounts),
+  ...Object.keys(antigravity),
   ...Object.keys(taskRecovery),
   ...Object.keys(cliGui),
   ...Object.keys(conversationSync),
@@ -128,6 +131,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(loungeAssistance),
   ...Object.keys(loungeNotifications),
   ...Object.keys(loungeTray),
+  ...Object.keys(loungeHistoryActions),
   'client.remoteDesktop.takeoverTitle', 'client.remoteDesktop.takeoverMessage',
   'client.remoteDesktop.takeoverConfirm', 'client.remoteDesktop.takeoverCancel',
   'client.remoteDesktop.connectionInUse', 'client.remoteDesktop.connectionCancelled',

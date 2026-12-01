@@ -1,0 +1,20 @@
+{
+  "client.antigravity.planFree": "免费版",
+  "client.antigravity.planPro": "Pro",
+  "client.antigravity.planUltra": "Ultra",
+  "client.antigravity.planStandard": "标准版",
+  "client.antigravity.title": "添加 / 更新 Antigravity 账户",
+  "client.antigravity.hint": "登录后，可在 Agent Hub 中为 Codex、Claude 和 Gemini CLI 选择此账户，使用 Antigravity 提供的模型。",
+  "client.antigravity.signIn": "使用 Google 账户登录",
+  "client.antigravity.signInHint": "在浏览器中授权，然后粘贴返回的链接。",
+  "client.antigravity.callbackHint": "完成授权后，浏览器可能显示无法连接 localhost。请复制地址栏中的完整链接并粘贴到下方。",
+  "client.antigravity.callback": "授权返回链接",
+  "client.antigravity.saved": "Antigravity 账户已保存，可在 Agent Hub 中选择。",
+  "client.antigravity.menuHint": "Google · 支持三种 CLI",
+  "client.antigravity.networkFailed": "暂时无法连接 Antigravity，请稍后重试。",
+  "client.antigravity.projectUnavailable": "此账户尚未开通 Antigravity。请先在 Antigravity 完成账户设置，再重新登录。",
+  "client.antigravity.noModels": "此账户暂无可用模型。请确认 Antigravity 已开通后重试。",
+  "client.antigravity.managedAccount": "请在账户页面的 Antigravity 区域管理此账户。",
+  "client.antigravity.removeHint": "删除此电脑上保存的 Antigravity 授权。使用此账户的会话需要选择其他账户后才能继续。",
+  "client.antigravity.selectDevice": "选择管理 Antigravity 账户的电脑"
+}
