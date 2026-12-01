@@ -127,6 +127,7 @@ export interface MessageParams36 {
   "market.bookmarkSyncing": Record<string, never>;
   "market.browserActiveMappingsHint": Record<string, never>;
   "market.browserAddress": Record<string, never>;
+  "market.browserAnnotateAndReference": Record<string, never>;
   "market.browserBack": Record<string, never>;
   "market.browserBlank": Record<string, never>;
   "market.browserCaptureUnsupported": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams36 {
   "market.browserPasswordHide": Record<string, never>;
   "market.browserPasswordHttps": Record<string, never>;
   "market.browserPasswordInvalid": Record<string, never>;
-  "market.browserPasswordOrigin": Record<string, never>;
 }
