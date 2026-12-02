@@ -14,7 +14,7 @@
   "client.antigravity.networkFailed": "Unable to reach Antigravity right now. Please try again later.",
   "client.antigravity.projectUnavailable": "This account is not ready for Antigravity. Complete account setup in Antigravity, then sign in again.",
   "client.antigravity.noModels": "No models are available for this account. Check that Antigravity is enabled, then try again.",
-  "client.antigravity.managedAccount": "Manage this account in the Antigravity section of the Accounts page.",
+  "client.antigravity.managedAccount": "Manage this Antigravity account in the official accounts list.",
   "client.antigravity.removeHint": "Delete the Antigravity authorization saved on this computer. Sessions using this account will need another account to continue.",
   "client.antigravity.selectDevice": "Choose the computer for Antigravity accounts"
 }

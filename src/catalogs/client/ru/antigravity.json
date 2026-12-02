@@ -14,7 +14,7 @@
   "client.antigravity.networkFailed": "Не удалось подключиться к Antigravity. Повторите попытку позже.",
   "client.antigravity.projectUnavailable": "Аккаунт ещё не готов к работе с Antigravity. Завершите настройку в Antigravity и войдите снова.",
   "client.antigravity.noModels": "Для этого аккаунта нет доступных моделей. Убедитесь, что Antigravity включён, и повторите попытку.",
-  "client.antigravity.managedAccount": "Управляйте этим аккаунтом в разделе Antigravity на странице аккаунтов.",
+  "client.antigravity.managedAccount": "Управлять этим аккаунтом Antigravity можно в списке официальных аккаунтов.",
   "client.antigravity.removeHint": "Удалить авторизацию Antigravity, сохранённую на этом компьютере. Для продолжения сеансов потребуется выбрать другой аккаунт.",
   "client.antigravity.selectDevice": "Выберите компьютер для управления аккаунтами Antigravity"
 }

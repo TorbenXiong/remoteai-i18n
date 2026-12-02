@@ -14,7 +14,7 @@
   "client.antigravity.networkFailed": "暂时无法连接 Antigravity，请稍后重试。",
   "client.antigravity.projectUnavailable": "此账户尚未开通 Antigravity。请先在 Antigravity 完成账户设置，再重新登录。",
   "client.antigravity.noModels": "此账户暂无可用模型。请确认 Antigravity 已开通后重试。",
-  "client.antigravity.managedAccount": "请在账户页面的 Antigravity 区域管理此账户。",
+  "client.antigravity.managedAccount": "请在「账户管理」的官方账户列表中管理此 Antigravity 账户。",
   "client.antigravity.removeHint": "删除此电脑上保存的 Antigravity 授权。使用此账户的会话需要选择其他账户后才能继续。",
   "client.antigravity.selectDevice": "选择管理 Antigravity 账户的电脑"
 }
