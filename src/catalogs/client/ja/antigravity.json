@@ -14,7 +14,7 @@
   "client.antigravity.networkFailed": "現在 Antigravity に接続できません。しばらくしてから再試行してください。",
   "client.antigravity.projectUnavailable": "このアカウントは Antigravity を利用する準備ができていません。Antigravity で設定を完了し、再度ログインしてください。",
   "client.antigravity.noModels": "このアカウントで利用できるモデルがありません。Antigravity が有効になっていることを確認してください。",
-  "client.antigravity.managedAccount": "アカウントページの Antigravity セクションで管理してください。",
+  "client.antigravity.managedAccount": "この Antigravity アカウントは公式アカウント一覧で管理できます。",
   "client.antigravity.removeHint": "このコンピューターに保存された Antigravity の認証情報を削除します。利用中のセッションを続けるには別のアカウントが必要です。",
   "client.antigravity.selectDevice": "Antigravity アカウントを管理するコンピューターを選択"
 }
