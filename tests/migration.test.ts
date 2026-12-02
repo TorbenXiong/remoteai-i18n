@@ -2,6 +2,7 @@ import loungeAttachments from '../src/catalogs/client/zh/loungeAttachments.json'
 import lanWeb from '../src/catalogs/client/zh/lanWeb.json';
 import officialAccounts from '../src/catalogs/client/zh/officialAccounts.json';
 import antigravity from '../src/catalogs/client/zh/antigravity.json';
+import imageEditor from '../src/catalogs/client/zh/imageEditor.json';
 import cliGui from '../src/catalogs/client/zh/cliGui.json';
 import remoteCommand from '../src/catalogs/client/zh/remoteCommand.json';
 import computerUseAdmin from '../src/catalogs/client/zh/computerUseAdmin.json';
@@ -70,6 +71,7 @@ const baselines = {
 
 // New complete templates added after migration are covered by the catalog completeness checks.
 const additions = new Set(['client.chat.usePlugin',
+  ...Object.keys(imageEditor),
   ...Object.keys(cleanup),
   ...Object.keys(lanWeb),
   'client.terminal.openInSidebarBrowser', 'client.terminal.openInStandaloneBrowser',

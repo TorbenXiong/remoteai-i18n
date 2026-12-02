@@ -1,0 +1,13 @@
+{
+  "client.imageEditor.crop": "裁剪",
+  "client.imageEditor.applyCrop": "完成裁剪",
+  "client.imageEditor.cropRegion": "移动裁剪框",
+  "client.imageEditor.cropTop": "调整裁剪框上边缘",
+  "client.imageEditor.cropBottom": "调整裁剪框下边缘",
+  "client.imageEditor.cropLeft": "调整裁剪框左边缘",
+  "client.imageEditor.cropRight": "调整裁剪框右边缘",
+  "client.imageEditor.cropTopLeft": "调整裁剪框左上角",
+  "client.imageEditor.cropTopRight": "调整裁剪框右上角",
+  "client.imageEditor.cropBottomLeft": "调整裁剪框左下角",
+  "client.imageEditor.cropBottomRight": "调整裁剪框右下角"
+}

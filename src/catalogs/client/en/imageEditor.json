@@ -1,0 +1,13 @@
+{
+  "client.imageEditor.crop": "Crop",
+  "client.imageEditor.applyCrop": "Apply crop",
+  "client.imageEditor.cropRegion": "Move crop area",
+  "client.imageEditor.cropTop": "Adjust top crop edge",
+  "client.imageEditor.cropBottom": "Adjust bottom crop edge",
+  "client.imageEditor.cropLeft": "Adjust left crop edge",
+  "client.imageEditor.cropRight": "Adjust right crop edge",
+  "client.imageEditor.cropTopLeft": "Adjust top left crop corner",
+  "client.imageEditor.cropTopRight": "Adjust top right crop corner",
+  "client.imageEditor.cropBottomLeft": "Adjust bottom left crop corner",
+  "client.imageEditor.cropBottomRight": "Adjust bottom right crop corner"
+}
