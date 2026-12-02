@@ -1,0 +1,7 @@
+{
+  "DisplayTitle": "Remote desktop options",
+  "DisplayLabel": "Install the virtual display driver",
+  "DisplayHint": "Use remote desktop while the screen is off or privacy mode is on.",
+  "DisplaySkipped": "Remote AI is installed. To add the virtual display driver later, turn on Privacy screen in a remote desktop session.",
+  "DisplayRestart": "Remote AI is installed. Restart Windows to finish setting up the virtual display driver."
+}
