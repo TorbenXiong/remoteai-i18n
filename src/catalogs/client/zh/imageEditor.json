@@ -1,4 +1,5 @@
 {
+  "client.imageEditor.line": "直线",
   "client.imageEditor.crop": "裁剪",
   "client.imageEditor.applyCrop": "完成裁剪",
   "client.imageEditor.cropRegion": "移动裁剪框",

@@ -1,4 +1,5 @@
 {
+  "client.imageEditor.line": "Straight line",
   "client.imageEditor.crop": "Crop",
   "client.imageEditor.applyCrop": "Apply crop",
   "client.imageEditor.cropRegion": "Move crop area",

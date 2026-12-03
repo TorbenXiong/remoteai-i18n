@@ -1,4 +1,5 @@
 {
+  "client.imageEditor.line": "Прямая линия",
   "client.imageEditor.crop": "Обрезать",
   "client.imageEditor.applyCrop": "Применить обрезку",
   "client.imageEditor.cropRegion": "Переместить область обрезки",

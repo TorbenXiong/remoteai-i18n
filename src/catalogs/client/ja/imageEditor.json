@@ -1,4 +1,5 @@
 {
+  "client.imageEditor.line": "直線",
   "client.imageEditor.crop": "切り抜き",
   "client.imageEditor.applyCrop": "切り抜きを確定",
   "client.imageEditor.cropRegion": "切り抜き範囲を移動",

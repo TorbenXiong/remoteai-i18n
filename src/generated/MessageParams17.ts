@@ -160,6 +160,7 @@ export interface MessageParams17 {
   "client.imageEditor.cropTop": Record<string, never>;
   "client.imageEditor.cropTopLeft": Record<string, never>;
   "client.imageEditor.cropTopRight": Record<string, never>;
+  "client.imageEditor.line": Record<string, never>;
   "client.interface.goal": Record<string, never>;
   "client.interface.message": Record<string, never>;
   "client.interface.message.09c48a": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams17 {
   "client.lounge.about": Record<string, never>;
   "client.lounge.accountLookupAmbiguous": Record<string, never>;
   "client.lounge.accountLookupFailed": Record<string, never>;
-  "client.lounge.accountLookupHint": Record<string, never>;
 }
