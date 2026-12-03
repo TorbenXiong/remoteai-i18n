@@ -1,4 +1,9 @@
 {
+  "windowsInstaller": {
+    "source": "platform/desktop/windows-installer/en.json",
+    "nsis": "apps/desktop/src-tauri/windows/display-copy.nsh",
+    "wix": "apps/desktop/src-tauri/windows/display-copy.wxi"
+  },
   "mirrors": [
     {
       "source": "platform/desktop/src-tauri/src/codex_gui/computer_reference_copy.rs",
