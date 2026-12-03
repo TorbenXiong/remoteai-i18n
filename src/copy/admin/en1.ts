@@ -1,6 +1,13 @@
 export default {
   "app.subtitle": "Management Console",
   "language.label": "Language",
+  "nav.group.users": "Users & permissions",
+  "nav.group.models": "Models & pricing",
+  "nav.group.chat": "Chat management",
+  "nav.group.marketplace": "Marketplace & community",
+  "nav.group.clients": "Client management",
+  "nav.group.files": "Files & downloads",
+  "nav.group.notifications": "Notifications & email",
   "nav.dashboard": "Dashboard",
   "nav.myAccounts": "My Accounts",
   "nav.users": "Users",
