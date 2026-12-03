@@ -9,5 +9,12 @@
   "market.browserSearchDuckDuckGo": "DuckDuckGo",
   "market.browserSearchSaveFailed": "Could not save your search engine setting. Try again.",
   "market.browserNoActiveMappings": "No port mappings are available to open",
-  "market.browserActiveMappingsHint": "Choose an active mapped address to open in this page."
+  "market.browserActiveMappingsHint": "Choose an active mapped address to open in this page.",
+  "market.browserSearchManage": "Manage search engines",
+  "market.browserSearchAdd": "Add search engine",
+  "market.browserSearchUrl": "Search URL",
+  "market.browserSearchHint": "Use %s for the search terms, for example https://example.com/search?q=%s",
+  "market.browserSearchInvalid": "Enter a full HTTP or HTTPS search URL that includes %s.",
+  "market.browserSearchBuiltIn": "Built-in",
+  "market.browserSearchDelete": "Delete {name}"
 }

@@ -9,5 +9,12 @@
   "market.browserSearchDuckDuckGo": "DuckDuckGo",
   "market.browserSearchSaveFailed": "未能保存搜索引擎设置，请重试。",
   "market.browserNoActiveMappings": "暂无可打开的端口映射",
-  "market.browserActiveMappingsHint": "选择正在映射的地址，在当前页面打开。"
+  "market.browserActiveMappingsHint": "选择正在映射的地址，在当前页面打开。",
+  "market.browserSearchManage": "搜索引擎管理",
+  "market.browserSearchAdd": "添加搜索引擎",
+  "market.browserSearchUrl": "搜索网址",
+  "market.browserSearchHint": "用 %s 代表搜索词，例如 https://example.com/search?q=%s",
+  "market.browserSearchInvalid": "请输入包含 %s 的完整搜索网址，以 http:// 或 https:// 开头。",
+  "market.browserSearchBuiltIn": "内置",
+  "market.browserSearchDelete": "删除「{name}」"
 }

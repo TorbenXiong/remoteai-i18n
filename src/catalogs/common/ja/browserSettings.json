@@ -9,5 +9,12 @@
   "market.browserSearchDuckDuckGo": "DuckDuckGo",
   "market.browserSearchSaveFailed": "検索エンジンの設定を保存できませんでした。もう一度お試しください。",
   "market.browserNoActiveMappings": "開けるポートマッピングはありません",
-  "market.browserActiveMappingsHint": "有効なマッピングのアドレスを選ぶと、このページで開きます。"
+  "market.browserActiveMappingsHint": "有効なマッピングのアドレスを選ぶと、このページで開きます。",
+  "market.browserSearchManage": "検索エンジンの管理",
+  "market.browserSearchAdd": "検索エンジンを追加",
+  "market.browserSearchUrl": "検索 URL",
+  "market.browserSearchHint": "検索語を %s で指定します。例：https://example.com/search?q=%s",
+  "market.browserSearchInvalid": "%s を含む、http:// または https:// で始まる検索 URL を入力してください。",
+  "market.browserSearchBuiltIn": "組み込み",
+  "market.browserSearchDelete": "「{name}」を削除"
 }

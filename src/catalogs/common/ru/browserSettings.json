@@ -9,5 +9,12 @@
   "market.browserSearchDuckDuckGo": "DuckDuckGo",
   "market.browserSearchSaveFailed": "Не удалось сохранить выбор поисковой системы. Повторите попытку.",
   "market.browserNoActiveMappings": "Нет доступных для открытия пробросов портов",
-  "market.browserActiveMappingsHint": "Выберите адрес активного проброса, чтобы открыть его на этой странице."
+  "market.browserActiveMappingsHint": "Выберите адрес активного проброса, чтобы открыть его на этой странице.",
+  "market.browserSearchManage": "Управление поисковыми системами",
+  "market.browserSearchAdd": "Добавить поисковую систему",
+  "market.browserSearchUrl": "URL для поиска",
+  "market.browserSearchHint": "Укажите %s вместо поискового запроса. Пример: https://example.com/search?q=%s",
+  "market.browserSearchInvalid": "Введите полный URL для поиска с %s, начинающийся с http:// или https://.",
+  "market.browserSearchBuiltIn": "Встроенная",
+  "market.browserSearchDelete": "Удалить «{name}»"
 }

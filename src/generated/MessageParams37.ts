@@ -53,14 +53,21 @@ export interface MessageParams37 {
   "market.browserReload": Record<string, never>;
   "market.browserRestore": Record<string, never>;
   "market.browserReturnToPage": Record<string, never>;
+  "market.browserSearchAdd": Record<string, never>;
   "market.browserSearchBaidu": Record<string, never>;
   "market.browserSearchBing": Record<string, never>;
+  "market.browserSearchBuiltIn": Record<string, never>;
+  "market.browserSearchDelete": { "name": string | number };
   "market.browserSearchDuckDuckGo": Record<string, never>;
   "market.browserSearchEngine": Record<string, never>;
   "market.browserSearchGoogle": Record<string, never>;
+  "market.browserSearchHint": Record<string, never>;
+  "market.browserSearchInvalid": Record<string, never>;
+  "market.browserSearchManage": Record<string, never>;
   "market.browserSearchOrAddress": Record<string, never>;
   "market.browserSearchSaveFailed": Record<string, never>;
   "market.browserSearchTabs": Record<string, never>;
+  "market.browserSearchUrl": Record<string, never>;
   "market.browserSettings": Record<string, never>;
   "market.browserStaleReference": Record<string, never>;
   "market.browserTabActions": Record<string, never>;
@@ -193,11 +200,4 @@ export interface MessageParams37 {
   "market.manualOrder": Record<string, never>;
   "market.marketingBadge": Record<string, never>;
   "market.mine": Record<string, never>;
-  "market.missing": Record<string, never>;
-  "market.missingPrice": Record<string, never>;
-  "market.model": Record<string, never>;
-  "market.modelConfiguration": Record<string, never>;
-  "market.modelPlaceholder": Record<string, never>;
-  "market.models": Record<string, never>;
-  "market.modelsEmpty": Record<string, never>;
 }

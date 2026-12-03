@@ -39,8 +39,9 @@ export function generatePlatformResources({ root, hostRoot, manifest }, generate
       : target.endsWith('.strings') ? `/* ${notice} */\n` : `// ${notice}\n`;
     generated.set(target, banner + read(source));
   }
-  for (const { source, target, name } of manifest.sections ?? []) {
+  for (const { source, target, name, optionalTarget } of manifest.sections ?? []) {
     const file = target;
+    if (optionalTarget && !fs.existsSync(inside(hostRoot, target))) continue;
     const content = generated.get(file)
       ?? fs.readFileSync(inside(hostRoot, target), 'utf8').replace(/\r\n/g, '\n');
     const pattern = new RegExp(`^([ \\t]*)// i18n:${name}:start\\n[\\s\\S]*?^\\1// i18n:${name}:end`, 'm');
