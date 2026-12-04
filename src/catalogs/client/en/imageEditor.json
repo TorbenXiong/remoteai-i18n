@@ -1,4 +1,9 @@
 {
+  "client.imageEditor.hue": "Hue",
+  "client.imageEditor.saturation": "Saturation",
+  "client.imageEditor.brightness": "Brightness",
+  "client.imageEditor.originalColor": "Original color",
+  "client.imageEditor.newColor": "New color",
   "client.imageEditor.line": "Straight line",
   "client.imageEditor.crop": "Crop",
   "client.imageEditor.applyCrop": "Apply crop",

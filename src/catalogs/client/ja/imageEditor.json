@@ -1,4 +1,9 @@
 {
+  "client.imageEditor.hue": "色相",
+  "client.imageEditor.saturation": "彩度",
+  "client.imageEditor.brightness": "明度",
+  "client.imageEditor.originalColor": "元の色",
+  "client.imageEditor.newColor": "新しい色",
   "client.imageEditor.line": "直線",
   "client.imageEditor.crop": "切り抜き",
   "client.imageEditor.applyCrop": "切り抜きを確定",

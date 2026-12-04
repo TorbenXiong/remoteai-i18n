@@ -150,6 +150,7 @@ export interface MessageParams17 {
   "client.imageAi.theEditedImageWillAppearInThisConversation": Record<string, never>;
   "client.imageAi.widthPixels": Record<string, never>;
   "client.imageEditor.applyCrop": Record<string, never>;
+  "client.imageEditor.brightness": Record<string, never>;
   "client.imageEditor.crop": Record<string, never>;
   "client.imageEditor.cropBottom": Record<string, never>;
   "client.imageEditor.cropBottomLeft": Record<string, never>;
@@ -160,7 +161,11 @@ export interface MessageParams17 {
   "client.imageEditor.cropTop": Record<string, never>;
   "client.imageEditor.cropTopLeft": Record<string, never>;
   "client.imageEditor.cropTopRight": Record<string, never>;
+  "client.imageEditor.hue": Record<string, never>;
   "client.imageEditor.line": Record<string, never>;
+  "client.imageEditor.newColor": Record<string, never>;
+  "client.imageEditor.originalColor": Record<string, never>;
+  "client.imageEditor.saturation": Record<string, never>;
   "client.interface.goal": Record<string, never>;
   "client.interface.message": Record<string, never>;
   "client.interface.message.09c48a": Record<string, never>;
@@ -195,9 +200,4 @@ export interface MessageParams17 {
   "client.keyring.retry": Record<string, never>;
   "client.keyring.service": Record<string, never>;
   "client.keyring.title": Record<string, never>;
-  "client.keyring.unlock": Record<string, never>;
-  "client.keyring.unlockDetail": Record<string, never>;
-  "client.lounge.about": Record<string, never>;
-  "client.lounge.accountLookupAmbiguous": Record<string, never>;
-  "client.lounge.accountLookupFailed": Record<string, never>;
 }

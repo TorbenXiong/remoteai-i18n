@@ -1,4 +1,9 @@
 {
+  "client.imageEditor.hue": "色相",
+  "client.imageEditor.saturation": "饱和度",
+  "client.imageEditor.brightness": "明度",
+  "client.imageEditor.originalColor": "原颜色",
+  "client.imageEditor.newColor": "新颜色",
   "client.imageEditor.line": "直线",
   "client.imageEditor.crop": "裁剪",
   "client.imageEditor.applyCrop": "完成裁剪",

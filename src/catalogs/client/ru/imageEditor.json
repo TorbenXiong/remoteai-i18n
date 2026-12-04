@@ -1,4 +1,9 @@
 {
+  "client.imageEditor.hue": "Цветовой тон",
+  "client.imageEditor.saturation": "Насыщенность",
+  "client.imageEditor.brightness": "Яркость",
+  "client.imageEditor.originalColor": "Исходный цвет",
+  "client.imageEditor.newColor": "Новый цвет",
   "client.imageEditor.line": "Прямая линия",
   "client.imageEditor.crop": "Обрезать",
   "client.imageEditor.applyCrop": "Применить обрезку",
