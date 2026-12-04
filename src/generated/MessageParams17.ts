@@ -164,6 +164,7 @@ export interface MessageParams17 {
   "client.imageEditor.hue": Record<string, never>;
   "client.imageEditor.line": Record<string, never>;
   "client.imageEditor.newColor": Record<string, never>;
+  "client.imageEditor.opacity": Record<string, never>;
   "client.imageEditor.originalColor": Record<string, never>;
   "client.imageEditor.saturation": Record<string, never>;
   "client.interface.goal": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams17 {
   "client.keyring.remoteTitle": Record<string, never>;
   "client.keyring.retry": Record<string, never>;
   "client.keyring.service": Record<string, never>;
-  "client.keyring.title": Record<string, never>;
 }

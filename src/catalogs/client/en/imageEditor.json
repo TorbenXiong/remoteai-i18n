@@ -1,5 +1,6 @@
 {
   "client.imageEditor.hue": "Hue",
+  "client.imageEditor.opacity": "Opacity",
   "client.imageEditor.saturation": "Saturation",
   "client.imageEditor.brightness": "Brightness",
   "client.imageEditor.originalColor": "Original color",

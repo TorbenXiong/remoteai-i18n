@@ -1,5 +1,6 @@
 {
   "client.imageEditor.hue": "色相",
+  "client.imageEditor.opacity": "不透明度",
   "client.imageEditor.saturation": "彩度",
   "client.imageEditor.brightness": "明度",
   "client.imageEditor.originalColor": "元の色",

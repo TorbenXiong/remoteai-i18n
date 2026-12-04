@@ -1,5 +1,6 @@
 {
   "client.imageEditor.hue": "Цветовой тон",
+  "client.imageEditor.opacity": "Непрозрачность",
   "client.imageEditor.saturation": "Насыщенность",
   "client.imageEditor.brightness": "Яркость",
   "client.imageEditor.originalColor": "Исходный цвет",
