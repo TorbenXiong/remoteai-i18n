@@ -72,6 +72,7 @@ export interface MessageParams31 {
   "common.items.count": { "count": number };
   "companionPet.appearance": Record<string, never>;
   "companionPet.autoPreview": Record<string, never>;
+  "companionPet.claude": Record<string, never>;
   "companionPet.close": Record<string, never>;
   "companionPet.completed": Record<string, never>;
   "companionPet.dataDetails": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams31 {
   "dreamSkin.resume": Record<string, never>;
   "dreamSkin.save.action": Record<string, never>;
   "dreamSkin.save.description": Record<string, never>;
-  "dreamSkin.save.modalTitle": Record<string, never>;
 }
