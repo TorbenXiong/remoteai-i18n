@@ -9,6 +9,8 @@
   "client.projectExplorer.computer": "此电脑",
   "client.projectExplorer.home": "Home",
   "client.projectExplorer.desktop": "桌面",
+  "client.projectExplorer.pictures": "图片",
+  "client.projectExplorer.videos": "视频",
   "client.projectExplorer.downloads": "下载",
   "client.projectExplorer.recent": "最近项目",
   "client.projectExplorer.disk": "本地磁盘 ({drive})",

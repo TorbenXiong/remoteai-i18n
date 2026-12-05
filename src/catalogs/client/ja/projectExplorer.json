@@ -9,6 +9,8 @@
   "client.projectExplorer.computer": "PC",
   "client.projectExplorer.home": "ホーム",
   "client.projectExplorer.desktop": "デスクトップ",
+  "client.projectExplorer.pictures": "ピクチャ",
+  "client.projectExplorer.videos": "ビデオ",
   "client.projectExplorer.downloads": "ダウンロード",
   "client.projectExplorer.recent": "最近のプロジェクト",
   "client.projectExplorer.disk": "ローカル ディスク ({drive})",

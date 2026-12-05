@@ -46,6 +46,7 @@ export interface MessageParams24 {
   "client.projectExplorer.open": Record<string, never>;
   "client.projectExplorer.paste": Record<string, never>;
   "client.projectExplorer.pathCopied": Record<string, never>;
+  "client.projectExplorer.pictures": Record<string, never>;
   "client.projectExplorer.recent": Record<string, never>;
   "client.projectExplorer.refresh": Record<string, never>;
   "client.projectExplorer.rename": Record<string, never>;
@@ -62,6 +63,7 @@ export interface MessageParams24 {
   "client.projectExplorer.truncated": Record<string, never>;
   "client.projectExplorer.type": Record<string, never>;
   "client.projectExplorer.up": Record<string, never>;
+  "client.projectExplorer.videos": Record<string, never>;
   "client.projectExplorer.view": Record<string, never>;
   "client.projectPicker.chooseLocation": Record<string, never>;
   "client.projectPicker.currentPath": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams24 {
   "client.remoteDesktop.exitFullscreen": Record<string, never>;
   "client.remoteDesktop.expandMouseControls": Record<string, never>;
   "client.remoteDesktop.filesReceivedDownloadThemBelow": Record<string, never>;
-  "client.remoteDesktop.filesReceivedSelectDownloadFilesToSaveThem": Record<string, never>;
-  "client.remoteDesktop.fileTransferFailedPleaseCopyTheFilesAgain": Record<string, never>;
 }
